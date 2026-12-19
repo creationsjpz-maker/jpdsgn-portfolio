@@ -149,6 +149,8 @@ input::placeholder,textarea::placeholder{color:rgba(246,245,240,.6)}
 .tb:hover{color:var(--ink);border-color:var(--mut)}.tb[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
 .tl{font:700 clamp(21px,4.6vw,68px)/.98 var(--sans);letter-spacing:-.04em;text-wrap:balance}
 .tb small{font:500 11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+@media(max-width:700px){.chr{gap:6px}.cb{min-width:44px;padding:6px}.cb .ca{font-size:30px}.ch i{display:block;margin-top:8px;font-size:clamp(11.5px,3.3vw,15px);line-height:1.2;white-space:nowrap}}
+@media(max-width:460px){.ch b{font-size:clamp(24px,7.4vw,34px);line-height:.98;min-height:1.96em;display:flex;align-items:center;justify-content:center}}
 .tb:focus-visible,.vb:focus-visible,.vcl:focus-visible{outline:2px solid var(--or);outline-offset:4px}
 @keyframes tpin{from{opacity:0;transform:translateY(16px)}}.tpin{animation:tpin .5s cubic-bezier(.16,1,.3,1)}
 .vp{padding-bottom:clamp(72px,10vw,140px)}
